@@ -53,17 +53,19 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## SIMULATION USING VIRTUAL LAB
 
-Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
+<img width="257" height="459" alt="Screenshot 2026-12-04 232514" src="https://github.com/user-attachments/assets/2e01ad5e-a139-4f9f-8e2c-c5d7c89a211d" />
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1097" height="637" alt="Screenshot 2026-11-30 104310" src="https://github.com/user-attachments/assets/4d705d51-db84-45c4-9c3b-6d0877606c2e" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1096" height="650" alt="Screenshot 2026-11-30 104324" src="https://github.com/user-attachments/assets/b54b3f31-f511-468a-9446-2e7484b60759" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -104,7 +106,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="1280" height="783" alt="WhatsApp Image 2026-12-04 at 11 36 54 PM" src="https://github.com/user-attachments/assets/09b5a7ce-6bbc-4e74-a04e-1a056d17cca0" />
+
 
 **Figure 4:** LVDT characteristics
 
